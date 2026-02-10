@@ -1,0 +1,98 @@
+# Git Ignore File for Fraud Detection Project
+# This file tells Git which files/folders to NOT upload to GitHub
+
+# ============================================================================
+# EXCLUDE: Helper/Guide Files (Keep locally, don't upload)
+# ============================================================================
+
+# These are for YOUR reference only, not needed on GitHub
+HOW_TO_POST_ON_LINKEDIN.md
+PROJECT_STRUCTURE.md
+CLEANUP_SUMMARY.md
+
+# ============================================================================
+# EXCLUDE: Python Cache & Environment Files
+# ============================================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# ============================================================================
+# EXCLUDE: Jupyter Notebook Checkpoints
+# ============================================================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# ============================================================================
+# EXCLUDE: IDE and Editor Files
+# ============================================================================
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ============================================================================
+# EXCLUDE: Operating System Files
+# ============================================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ============================================================================
+# EXCLUDE: Temporary Files
+# ============================================================================
+
+*.log
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ============================================================================
+# OPTIONAL: Large Files (Uncomment if dataset is too large)
+# ============================================================================
+
+# If your CSV is too large for GitHub (>100MB), uncomment this:
+# data/credit_card_fraud_10k.csv
+# Note: Provide download link in README instead
+
+# ============================================================================
+# KEEP: These files WILL be uploaded to GitHub
+# ============================================================================
+
+# ✅ README.md - Main project overview
+# ✅ QUICK_START.md - Setup instructions
+# ✅ requirements.txt - Dependencies
+# ✅ code/ - All code files
+# ✅ data/ - Dataset (if <100MB)
+# ✅ docs/ - All documentation
